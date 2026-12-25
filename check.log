@@ -1,0 +1,8 @@
+census log: True ok
+verifier log: ok
+negative control [tampered h(10^7)]: rejected=True
+negative control [tampered known h(10^6)]: rejected=True
+negative control [endpoint confusion E_sf_le]: rejected=True
+negative control [h>E ordering]: rejected=True
+brute-force h(100)=37 ok
+ALL CHECKS PASS
